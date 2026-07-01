@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Stars](https://img.shields.io/github/stars/gitstq/blueeagle-ai-gateway?style=social)](https://github.com/gitstq/blueeagle-ai-gateway)
+[![Stars](https://img.shields.io/github/stars/gitstq/blueeagle-api?style=social)](https://github.com/gitstq/blueeagle-api)
 [![Cost](https://img.shields.io/badge/消耗倍率-0.09x-00C853?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTEuNDEgMTYuMDlWMjBoLTIuODJ2LTEuOTFjLTEuNzktLjM3LTMuMjktMS43Ni0zLjgzLTMuNDZsMi4xMi0uODhjLjM2Ljg5IDEuMDkgMS41NyAxLjk1IDEuODlWNy41YzAtLjI4LjIyLS41LjUtLjVzLjUuMjIuNS41djEuNThjMS40LjEyIDIuNSAxuMzMgMi41IDMuMTcgMCAxLjQtMS4xMiAyLjUtMi41IDIuNXMtMi41LTEuMS0yLjUtMi41YzAtLjgzLjQxLTEuNTcgMS4wMy0yLjA0LS4wMi4wNS0uMDMuMS0uMDMuMTUgMCAxLjEuOSAxLjkgMS45IDEuOXMxLjktLjggMS45LTEuOWMwLS44My0uNTMtMS41NC0xLjI3LTEuODF6IiBmaWxsPSIjZmZmIi8+PC9zdmc+)](https://ahg.codes)
 [![Ratio](https://img.shields.io/badge/充值比例-1:1-2962FF?style=flat-square)](https://ahg.codes)
 [![Native](https://img.shields.io/badge/原生官方号池-100%25-FF6D00?style=flat-square)](https://ahg.codes)
@@ -203,7 +203,7 @@ model="gemini-1.5-pro-latest"
 | 🌐 官方网站 | [https://ahg.codes](https://ahg.codes) | Official Website | [https://ahg.codes](https://ahg.codes) |
 | 💬 在线客服 | 官网右下角在线客服 | Live Chat | Bottom-right corner on website |
 | 📧 邮件支持 | support@ahg.codes | Email | support@ahg.codes |
-| 🐙 GitHub Issues | [提交Issue](https://github.com/gitstq/blueeagle-ai-gateway/issues) | GitHub Issues | [Submit Issue](https://github.com/gitstq/blueeagle-ai-gateway/issues) |
+| 🐙 GitHub Issues | [提交Issue](https://github.com/gitstq/blueeagle-api/issues) | GitHub Issues | [Submit Issue](https://github.com/gitstq/blueeagle-api/issues) |
 
 ---
 
